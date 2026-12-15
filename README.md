@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Laith Wassouf
 
-<!--
-**1wassouflaith-dotcom/1wassouflaith-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring data engineer from Southern California, planning to major in data engineering and computer science.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Harvard's CS50x, building my computer science foundations
+- A market data pipeline in Python and SQL (API to database to dashboard)
+- Using GitHub to document what I build as I learn
+
+## What I'm learning
+
+- Python, C, and SQL
+- Git and the command line
+- Docker, Postgres, and Airflow (next)
+- Data structures and algorithms
+
+## Goal
+
+Land a data or software engineering internship and grow into a data engineer who builds reliable, well-documented pipelines.
+
+## Find me here
+
+Check out my repositories below, or follow along as I build.
